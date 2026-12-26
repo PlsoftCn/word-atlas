@@ -1,3 +1,4 @@
+> **🎄 Merry Christmas & Happy New Year 2027 Event (Through Jan 1, 2027) · Thank You for 6,244+ GitHub Stars!** Featured in `awesome-english` (5.1k★) & `awesome-ielts` (1.1k★). **Word Atlas (Ciguang) iOS `v1.2.6`** is running its official **Holiday Lifetime Event** (one-time unlock option, zero ads, 100% offline FSRS-6), plus a complimentary **3-day full Pro gift pass** via official offer code [`WORDATLAS3`](https://apps.apple.com/redeem?ctx=offercodes&id=6827459612&code=WORDATLAS3). [🎄 Release Notes](https://github.com/designfuchen/word-atlas/releases/tag/v1.2.6-christmas-2026) · [2027 Study Guides (250 Pages)](https://api.billswise.cn/app/en/guides/)
 
 <div align="center">
 
@@ -29,6 +30,8 @@
 - **Australia PTE Academic (79+ Superior English):** [PTE Academic Vocabulary & Collocations Guide](https://api.billswise.cn/app/en/pte-academic-vocabulary/) · [澳洲 PTE 7/8 炸中文专页](https://api.billswise.cn/app/au/pte/)
 - **Sydney & Melbourne Uni / PR Hub:** [澳洲八大与悉尼/墨尔本雅思专页](https://api.billswise.cn/app/au/sydney-melbourne-ielts/)
 - **Canada / UK / US High-Score Guides:** [Canada Express Entry CLB 9](https://api.billswise.cn/app/en/canada-express-entry-ielts/) · [UK Universities & UKVI IELTS](https://api.billswise.cn/app/en/uk-universities-ielts-oet/) · [US TOEFL / Grad School Vocab](https://api.billswise.cn/app/en/usa-toefl-gre-grad-vocab/)
+
+> **Holiday & 2027 Guides:** [Christmas iPhone Guide](https://api.billswise.cn/app/en/christmas-2026-english-vocabulary-app-iphone/) · [US GRE & TOEFL Winter Sprint](https://api.billswise.cn/app/en/us-gre-toefl-holiday-vocab-sprint/) · [Visual Anki Alternative (No Subscription)](https://api.billswise.cn/app/en/best-anki-alternative-iphone-no-subscription/) · [Australia 2027 EOI/PTE](https://api.billswise.cn/app/au/2027-pte-ielts-eoi-plan/)
 
 [![Follow @yangleiocx3](https://img.shields.io/badge/Follow_me-@yangleiocx3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yangleiocx3)
 
